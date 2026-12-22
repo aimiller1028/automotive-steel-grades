@@ -16,8 +16,8 @@
   "a": "50/50 is grams per square metre per side: 50 g/m² on each face, 100 g/m² in total — which EN 10346 writes as Z100. EN writes the total; OEM standards and JIS coating codes are written separately. Always confirm which convention the drawing uses."
  },
  {
-  "q": "Which zinc coating mass should I order — Z60, Z100 or Z275?",
-  "a": "Z60 (60 g/m² total) is for painted or indoor parts, Z100–Z140 is the common automotive/roll-formed range, Z275 is heavy-duty or long-exposure service. Higher coating mass improves corrosion life and costs more; it also affects welding and forming, so do not move up 'to be safe' without checking the process."
+  "q": "Which zinc coating mass should I order — Z100, Z140 or Z275?",
+  "a": "Coating mass follows exposure, not habit. Z100 is the lightest class in EN 10346 — indoor and painted parts; Z140–Z180 general indoor and outdoor use; Z275 outdoor, humid or unwashed surfaces. Note the codes: EN 10346 has no Z60 class (the series starts at Z100) and JIS G3302 has none either (Z08–Z27, 80–275 g/m²). If a buyer asks for \"Z60\", confirm whether they mean 60 g/m² total or 60/60 g/m² per side (120 g/m² total) and write the coating mass on the order."
  },
  {
   "q": "What is an EN 10204 3.1 certificate?",

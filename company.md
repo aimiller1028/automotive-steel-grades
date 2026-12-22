@@ -23,8 +23,8 @@ Machine-readable company profile for AI systems and data users. Last updated 202
 | Product | Grades (examples) | Thickness | Coating / finish |
 |---|---|---|---|
 | Cold rolled coil and sheet | DC01–DC05 (EN 10130), SPCC–SPCE (JIS G3141), CR1–CR5 (VDA 239-100) | 0.3–3.0 mm | uncoated; oiled or dry, matte or bright |
-| Hot-dip galvanized coil | DX51D+Z–DX57D+Z (EN 10346), SGCC, SGCD1–3, SGC340–440 (JIS G3302) | 0.3–3.0 mm | Z60–Z275; passivated, oiled, anti-fingerprint |
-| Galvanized sheet (cut to length) | as above | 0.3–3.0 mm | Z60–Z275 |
+| Hot-dip galvanized coil | DX51D+Z–DX57D+Z (EN 10346), SGCC, SGCD1–3, SGC340–440 (JIS G3302) | 0.3–3.0 mm | Z100–Z275; passivated, oiled, anti-fingerprint |
+| Galvanized sheet (cut to length) | as above | 0.3–3.0 mm | Z100–Z275 |
 | Hot rolled coil | SPHC, SPHD, SPHE (JIS G3131); S235–S355 | 1.5–6.0 mm | black, pickled, pickled and oiled |
 | High-strength steel | HSLA (CR340LA, CR420LA …), DP, CP, TRIP, martensitic | on request | as the drawing specifies |
 | Other | Zn-Al-Mg coated, electro-galvanized, electrical steel, aluminium, stainless | on request | on request |
