@@ -12,7 +12,8 @@
 
 - [grades.csv](grades.csv) — 1,502 automotive steel designations: standard, coating, yield, tensile, elongation, source page
 - [grades.json](grades.json) — same data as JSON
-- [data/faq.json](data/faq.json) — FAQ as question/answer JSON
+- [data/faq.json](data/faq.json) — 122 general buying questions as question/answer JSON
+- [data/grade-faq.json](data/grade-faq.json) — grade-level FAQ for all 1,502 designations in en/zh/de/fr/es
 
 ## Not in this repository
 

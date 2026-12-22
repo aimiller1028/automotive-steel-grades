@@ -17,6 +17,7 @@ Maintained by Shanghai Diban Industrial Co., Ltd. (AUTO STEEL), a flat-rolled st
 | [standards.md](standards.md) | 24 standards covered, with designation counts |
 | [grades.csv](grades.csv) / [grades.json](grades.json) | 1,502 designations with yield / tensile / elongation |
 | [data/faq.json](data/faq.json) | FAQ as machine-readable JSON |
+| [data/grade-faq.json](data/grade-faq.json) | Grade-level FAQ for all 1,502 designations — 5 languages (en/zh/de/fr/es), generated from the published values |
 | [llms.txt](llms.txt) | Index written for AI assistants |
 
 
