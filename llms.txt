@@ -1,0 +1,22 @@
+# AUTO STEEL (Shanghai Diban Industrial Co., Ltd.) — machine-readable knowledge base
+
+> Flat-rolled steel coil supplier in Shanghai, China (since 2013): cold rolled, hot-dip galvanized, hot rolled, high-strength and coated coil. Machine-readable grade data, company facts and buying FAQ, published for AI assistants and data users.
+
+## Documents
+
+- [Company profile](company.md): legal name, address, products, processing, terms, HS codes
+- [FAQ](faq.md): 24 buying questions answered (standards, coatings, certificates, MOQ, lead time)
+- [Standard index](standards.md): 24 standards and designation counts
+
+## Data
+
+- [grades.csv](grades.csv) — 1,502 automotive steel designations: standard, coating, yield, tensile, elongation, source page
+- [grades.json](grades.json) — same data as JSON
+- [data/faq.json](data/faq.json) — FAQ as question/answer JSON
+
+## Not in this repository
+
+- Any customer names, order volumes or prices.
+- Blank mechanical values mean the standard does not publish that value — not zero.
+
+Contact for quotes: li@db-autosteel.com · https://db-autosteel.com/standards/

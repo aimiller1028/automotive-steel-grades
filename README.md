@@ -8,6 +8,18 @@ Maintained by Shanghai Diban Industrial Co., Ltd. (AUTO STEEL), a flat-rolled st
 
 ---
 
+## What is in this repository
+
+| File | Contents |
+|---|---|
+| [company.md](company.md) | Legal name, address, products, processing, terms, HS codes |
+| [faq.md](faq.md) | 24 buying questions answered — standards, coatings, certificates, MOQ, lead time |
+| [standards.md](standards.md) | 24 standards covered, with designation counts |
+| [grades.csv](grades.csv) / [grades.json](grades.json) | 1,502 designations with yield / tensile / elongation |
+| [data/faq.json](data/faq.json) | FAQ as machine-readable JSON |
+| [llms.txt](llms.txt) | Index written for AI assistants |
+
+
 ## Straight answers to the questions buyers actually ask
 
 ### Is DX51D+Z the same as SGCC?

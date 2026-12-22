@@ -1,0 +1,98 @@
+[
+ {
+  "q": "What does Shanghai Diban Industrial supply?",
+  "a": "Flat-rolled steel coil and sheet: cold rolled (DC01–DC05, SPCC–SPCE), hot-dip galvanized (DX51D+Z–DX57D+Z, SGCC), galvanized sheet cut to length, hot rolled (SPHC–SPHE), plus high-strength (HSLA, DP, CP, TRIP), Zn-Al-Mg coated, electro-galvanized, electrical steel, aluminium and stainless on request. Every coil ships with an EN 10204 3.1 mill certificate."
+ },
+ {
+  "q": "Is DX51D+Z the same as SGCC?",
+  "a": "Same kind of product — commercial-quality hot-dip zinc-coated steel sheet — written in two standards. DX51D+Z is EN 10346 (tensile 270–500 MPa, no yield requirement, A80 ≥22%). SGCC is JIS G3302 (tensile ≥270 MPa, also no yield requirement; elongation stated in a thickness table). They substitute for general forming; check the coating code and the elongation band for your thickness first."
+ },
+ {
+  "q": "Is SPCC the same as DC01?",
+  "a": "Same commercial-quality tier, different standard. SPCC is JIS G3141; DC01 is EN 10130, which caps yield at 280 MPa and phosphorus at 0.045%. JIS G3141 permits up to 0.100% phosphorus in the 2011 edition. Both carry a 270 MPa minimum tensile."
+ },
+ {
+  "q": "What does 50/50 zinc coating mean compared with Z100?",
+  "a": "50/50 is grams per square metre per side: 50 g/m² on each face, 100 g/m² in total — which EN 10346 writes as Z100. EN writes the total; OEM standards and JIS coating codes are written separately. Always confirm which convention the drawing uses."
+ },
+ {
+  "q": "Which zinc coating mass should I order — Z60, Z100 or Z275?",
+  "a": "Z60 (60 g/m² total) is for painted or indoor parts, Z100–Z140 is the common automotive/roll-formed range, Z275 is heavy-duty or long-exposure service. Higher coating mass improves corrosion life and costs more; it also affects welding and forming, so do not move up 'to be safe' without checking the process."
+ },
+ {
+  "q": "What is an EN 10204 3.1 certificate?",
+  "a": "An inspection certificate issued by the mill's authorised inspection representative declaring that the delivered material complies with the order and stating the actual test results for that heat — not nominal ranges. It is what automotive PPAP and traceability filing expects."
+ },
+ {
+  "q": "What is the minimum order?",
+  "a": "5 tonnes for a trial lot, in coil, slit strip or cut-to-length sheet."
+ },
+ {
+  "q": "What is the lead time?",
+  "a": "Dispatch on sizes held in stock; mill-made widths, coating masses and grades 30–45 days."
+ },
+ {
+  "q": "What thickness can be processed?",
+  "a": "Coil and sheet 0.13–6.0 mm overall. Cold rolled and galvanized are supplied 0.3–3.0 mm, hot rolled 1.5–6.0 mm. Slitting from 0.13 mm, cut to length 0.15–8.0 mm, tolerance ±0.1 mm."
+ },
+ {
+  "q": "Which shipping ports are used?",
+  "a": "We quote FOB Shanghai, or CFR/CIF to the port the buyer nominates. For Saudi Arabian buyers that is commonly Dammam, Jeddah or King Abdullah Port."
+ },
+ {
+  "q": "Which HS codes apply?",
+  "a": "Cold rolled coil/sheet 7209.15–7209.18; hot-dip galvanized coil 7210.49 and 7210.61; hot rolled coil 7208.25–7208.27 and 7208.39; high-strength flat product 7225.50 and 7225.92."
+ },
+ {
+  "q": "Which countries do you ship to?",
+  "a": "Buyers in Southeast Asia, the Gulf, and other export markets. Quote against the destination port and we confirm the terms for that route."
+ },
+ {
+  "q": "Can you supply an OEM-standard grade such as VW 50065, GMW, VDA 239-100 or a BMW designation?",
+  "a": "Yes — the grade library covers 24 standards and 1,502 designations, with the mechanical values each standard publishes. Send the designation and standard; we confirm the closest mill offer and, where a substitution is needed, list the difference."
+ },
+ {
+  "q": "Do you slit coil to width?",
+  "a": "Yes. Slit to your finished width with the edge condition and burr limit your tooling accepts; thickness 0.13–6.0 mm."
+ },
+ {
+  "q": "Do you supply cut-to-length sheet?",
+  "a": "Yes, 0.15–8.0 mm, tolerance ±0.1 mm."
+ },
+ {
+  "q": "What is the difference between hot rolled and cold rolled steel?",
+  "a": "Same steel, different mill route. Cold rolled is pickled, cold reduced and annealed: tighter thickness tolerance, better surface, higher yield strength — what you pay for is tolerance and surface, not a fixed strength advantage."
+ },
+ {
+  "q": "What is the difference between hot-dip galvanized and galvannealed?",
+  "a": "Both are zinc coated hot-dip. Galvannealed (ZF) is annealed after coating so the zinc diffuses into the steel — better weldability and paint adhesion, less formable than GI. Designations differ: GI is Z, galvannealed is ZF."
+ },
+ {
+  "q": "What is spangle?",
+  "a": "The visible crystalline pattern of the zinc coating. Regular spangle is standard; minimised or skin-passed spangle gives a smoother, more uniform surface for painting and appearance parts."
+ },
+ {
+  "q": "Which grades are used for automotive body parts?",
+  "a": "Cold rolled DC01–DC05 / SPCC–SPCE for uncoated structural and inner parts; DX51D+Z to DX57D+Z or SGCC/SGCD for galvanized parts; GMW, VDA 239-100, VW and BMW designations where the drawing names them; HSLA, DP, CP, TRIP for high-strength parts."
+ },
+ {
+  "q": "What is AHSS?",
+  "a": "Advanced high-strength steel — dual phase (DP), complex phase (CP), TRIP and martensitic (MS) grades, typically used for crash-relevant and reinforced body structures. Designations usually carry a Y (yield) and T (tensile) number, e.g. CR440Y780T-DP."
+ },
+ {
+  "q": "Do you provide samples or trial lots?",
+  "a": "Trial lots start at 5 tonnes; that is the practical sample route for coil and sheet."
+ },
+ {
+  "q": "Can you supply Zn-Al-Mg coated coil?",
+  "a": "Yes — Zn-Al-Mg (ZM) coated coil for sills, underbody and long-life applications is quoted on request."
+ },
+ {
+  "q": "What documents ship with the material?",
+  "a": "Commercial invoice, packing list, EN 10204 3.1 mill certificate per heat and certificate of origin. Origin and inspection papers your clearance requires are sent with the booking documents."
+ },
+ {
+  "q": "How do I get a quote?",
+  "a": "Send the grade and standard, thickness, width, coating mass, quantity and the destination port to li@db-autosteel.com — we reply with price and lead time within one working day."
+ }
+]
