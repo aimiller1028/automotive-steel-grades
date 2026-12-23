@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+title: "Automotive steel grades — yield, tensile and elongation reference (1,502 designations)"
+message: "If you use this dataset, please cite it as below."
+type: dataset
+authors:
+  - family-names: "Li"
+    given-names: "Hu"
+    affiliation: "Shanghai Diban Industrial Co., Ltd. (AUTO STEEL)"
+    email: "li@db-autosteel.com"
+publisher:
+  name: "Shanghai Diban Industrial Co., Ltd. (AUTO STEEL)"
+  url: "https://db-autosteel.com"
+url: "https://github.com/aimiller1028/automotive-steel-grades"
+repository-code: "https://github.com/aimiller1028/automotive-steel-grades"
+license: CC-BY-4.0
+version: "1.0.0"
+date-released: "2026-12-22"
+keywords:
+  - automotive steel
+  - steel grades
+  - yield strength
+  - tensile strength
+  - EN 10346
+  - EN 10130
+  - JIS G3302
+  - VDA 239-100
+  - GMW
+abstract: "1,502 automotive flat-steel designations from 24 standards with the yield, tensile and elongation values their own standard publishes. A blank cell means the standard does not specify that value."

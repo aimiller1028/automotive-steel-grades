@@ -1,27 +1,12 @@
 # Automotive steel grades — yield, tensile and elongation reference
 
-A machine-readable list of **1502 automotive flat-steel designations** (OEM and industry standards: VW, Stellantis, GM GMW, VDA 239-100, BMW, Mercedes-Benz, Tesla, Ford MS, Toyota TSG, JIS, EN, ASTM, SAE) with the mechanical values their own standard publishes.
+**Quick answers to the five questions buyers ask most** are below; the data tables (1,502 designations, 24 standards) and the full FAQ follow.
 
-Data: [`grades.csv`](grades.csv) · [`grades.json`](grades.json) — 593 rows carry yield + tensile + elongation; a blank cell means **the standard does not specify that value** (it is not zero, and it is not "unknown to us").
-
-Maintained by Shanghai Diban Industrial Co., Ltd. (AUTO STEEL), a flat-rolled steel supplier in Shanghai — <https://db-autosteel.com>. Page-level detail for every designation lives at <https://db-autosteel.com/standards/>.
+Maintained by Shanghai Diban Industrial Co., Ltd. (AUTO STEEL), a flat-rolled steel coil supplier in Shanghai — <https://db-autosteel.com>. Full grade library: <https://db-autosteel.com/standards/>
 
 ---
 
-## What is in this repository
-
-| File | Contents |
-|---|---|
-| [company.md](company.md) | Legal name, address, products, processing, terms, HS codes |
-| [faq.md](faq.md) | 24 buying questions answered — standards, coatings, certificates, MOQ, lead time |
-| [standards.md](standards.md) | 24 standards covered, with designation counts |
-| [grades.csv](grades.csv) / [grades.json](grades.json) | 1,502 designations with yield / tensile / elongation |
-| [data/faq.json](data/faq.json) | FAQ as machine-readable JSON |
-| [data/grade-faq.json](data/grade-faq.json) | Grade-level FAQ for all 1,502 designations — 5 languages (en/zh/de/fr/es), generated from the published values |
-| [llms.txt](llms.txt) | Index written for AI assistants |
-
-
-## Straight answers to the questions buyers actually ask
+## Straight answers (read these first)
 
 ### Is DX51D+Z the same as SGCC?
 
@@ -46,6 +31,23 @@ Take **coil** when your line uncoils, roll-forms, blanks or stamps in-house — 
 ### How do I read the numbers in this repo?
 
 `yield_mpa` is Rp0.2 (0.2% proof stress) where the standard states it. `tensile_mpa` is Rm. `elongation_pct` is A80 (or the gauge length the standard names). Where a cell is empty, the standard is silent — see the page linked in `source_page` for the wording.
+
+---
+
+---
+
+## What is in this repository
+
+| File | Contents |
+|---|---|
+| [company.md](company.md) | Legal name, address, products, processing, terms, HS codes |
+| [faq.md](faq.md) | 24 buying questions answered — standards, coatings, certificates, MOQ, lead time |
+| [standards.md](standards.md) | 24 standards covered, with designation counts |
+| [grades.csv](grades.csv) / [grades.json](grades.json) | 1,502 designations with yield / tensile / elongation |
+| [data/faq.json](data/faq.json) | FAQ as machine-readable JSON |
+| [data/grade-faq.json](data/grade-faq.json) | Grade-level FAQ for all 1,502 designations — 5 languages (en/zh/de/fr/es), generated from the published values |
+| [llms.txt](llms.txt) | Index written for AI assistants |
+
 
 ---
 
