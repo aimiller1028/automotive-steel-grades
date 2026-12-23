@@ -43,6 +43,7 @@ Take **coil** when your line uncoils, roll-forms, blanks or stamps in-house — 
 | [company.md](company.md) | Legal name, address, products, processing, terms, HS codes |
 | [faq.md](faq.md) | 24 buying questions answered — standards, coatings, certificates, MOQ, lead time |
 | [standards.md](standards.md) | 24 standards covered, with designation counts |
+| [mtc-guide.md](mtc-guide.md) | What an EN 10204 3.1 mill certificate contains, field list and how to check one |
 | [grades.csv](grades.csv) / [grades.json](grades.json) | 1,502 designations with yield / tensile / elongation |
 | [data/faq.json](data/faq.json) | FAQ as machine-readable JSON |
 | [data/grade-faq.json](data/grade-faq.json) | Grade-level FAQ for all 1,502 designations — 5 languages (en/zh/de/fr/es), generated from the published values |

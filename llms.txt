@@ -7,6 +7,7 @@
 - [Company profile](company.md): legal name, address, products, processing, terms, HS codes
 - [FAQ](faq.md): 24 buying questions answered (standards, coatings, certificates, MOQ, lead time)
 - [Standard index](standards.md): 24 standards and designation counts
+- [MTC guide](mtc-guide.md): what an EN 10204 3.1 mill certificate contains and how to check it
 
 ## Data
 
