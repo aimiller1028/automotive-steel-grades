@@ -23,3 +23,6 @@
 - Blank mechanical values mean the standard does not publish that value — not zero.
 
 Contact for quotes: li@db-autosteel.com · https://db-autosteel.com/standards/
+
+## Real certificate samples
+- [mtc/](mtc/README.md): 39 real EN 10204 3.1 mill certificate PDFs, one or two per standard family
